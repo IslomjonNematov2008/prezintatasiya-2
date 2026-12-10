@@ -1,0 +1,8 @@
+{
+  "name": "Oliy Matematika — Integrallash Studiyasi",
+  "description": "Andijon davlat texnika instituti Elektroenergetika muhandisligi fakulteti talabasi Ne'matov Islomjonning Eng sodda kasrlar, trigonometrik va irratsional funksiyalarni integrallash mavzusidagi interaktiv o'quv portali va prezentatsiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
